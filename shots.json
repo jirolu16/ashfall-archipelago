@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover.jpg", "query": "?demo=cover" },
+  { "name": "02-cockpit-night.jpg", "query": "?demo=cockpit" },
+  { "name": "03-sortie-chart.jpg", "query": "?demo=map" },
+  { "name": "04-ash-storm.jpg", "query": "?demo=storm" }
+]

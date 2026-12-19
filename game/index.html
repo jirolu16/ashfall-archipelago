@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASHFALL ARCHIPELAGO — Volcano Mail Seaplane</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0b1626;font-family:"Segoe UI",system-ui,sans-serif}
+  #gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+  #hud{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+  #fallback{position:absolute;inset:0;display:none;place-items:center;color:#ffe9c4;background:#14243d;text-align:center;padding:24px}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="hud"></canvas>
+<div id="fallback"><div><h1>ASHFALL ARCHIPELAGO</h1><p>This flight game needs WebGL in a desktop browser.<br>Try Chrome with hardware acceleration on.</p></div></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
